@@ -1,0 +1,19 @@
+Package: sstcp
+Type: Package
+Title: Longitudinal Subgroup Analysis with Latent Subject-Specific Thresholds
+Version: 0.1.0
+Authors@R: c(
+    person("Pu", "Zhang", role = "aut"),
+    person("Xingwei", "Tong", role = "aut"),
+    person("Jiao", "Jin", role = "aut"),
+    person("Jiakun", "Jiang", role = c("aut", "cre"), email = "jiakunj@bnu.edu.cn"))
+Description: Fits a two-component Gaussian longitudinal change-plane model
+    with a probit gate induced by a latent normal threshold. Models the
+    component means with varying coefficients and the common within-subject
+    covariance with a low-rank spline kernel. Provides baseline prediction,
+    posterior subgroup reconstruction, treatment contrasts and information-based
+    inference for fixed, identifiable interior models.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: splines, stats
